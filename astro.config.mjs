@@ -8,7 +8,16 @@ export default defineConfig({
   output: 'static',
   integrations: [
     tailwind(),
-    sitemap()
+    sitemap({
+      // Hand-built pages under public/ are invisible to the sitemap integration.
+      customPages: [
+        'https://mh-nguyen.cv/hairloss/',
+        'https://mh-nguyen.cv/hairloss/vi/',
+        'https://mh-nguyen.cv/medication-origin/',
+      ],
+      // /about/ is a noindex redirect to the homepage.
+      filter: (page) => page !== 'https://mh-nguyen.cv/about/',
+    })
   ],
   markdown: {
     shikiConfig: {
