@@ -29,6 +29,8 @@ export default defineConfig({
   // articles under /writing/; each old address forwards to the article that replaced it.
   redirects: {
     '/portfolio': '/',
+    // The Research page was retired on 2026-12-06; its address forwards to the homepage.
+    '/research': '/',
     '/portfolio/liteodyssey': '/writing/ai-agent-rare-disease-diagnosis-liteodyssey/',
     '/portfolio/pihf-mcp': '/',
     '/posts/5-aris-depression-explained': '/writing/does-finasteride-cause-depression/',

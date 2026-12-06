@@ -69,7 +69,6 @@ Preprints:
   - [Does finasteride cause diabetes? What a cohort of 71,307 men showed](https://mh-nguyen.cv/writing/does-finasteride-cause-diabetes/): Does finasteride cause diabetes? In 71,307 South Korean men, finasteride showed minimal type 2 diabetes risk (hazard ratio 1.06) and dutasteride none (0.97).
   - [Does finasteride affect blood sugar? What happened in 1,839 men with diabetes](https://mh-nguyen.cv/writing/does-finasteride-affect-blood-sugar/): Does finasteride affect blood sugar? In 1,839 men with type 2 diabetes, finasteride showed no worse glycemic control than tamsulosin (hazard ratio 1.27).
   - [An AI agent for rare disease diagnosis you can inspect: how liteOdyssey works](https://mh-nguyen.cv/writing/ai-agent-rare-disease-diagnosis-liteodyssey/): liteOdyssey is an open-source AI agent for rare disease diagnosis using HPO phenotypes, ranking the right disease first on 59.3% vs 26.5% of 1,243 cases.
-- [Research](https://mh-nguyen.cv/research/): how I approach evidence, including the dissertation, Below the Surface.
 - [CV (PDF)](https://mh-nguyen.cv/cv/Minh_Ha_Nguyen_CV.pdf): current curriculum vitae.
 
 ## Open Questions
