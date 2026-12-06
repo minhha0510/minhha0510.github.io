@@ -63,6 +63,12 @@ Preprints:
 - [Medication Origins Atlas](https://mh-nguyen.cv/medication-origin/): searchable histories of 115 commonly used drug classes covering 226 medication groups, with original accounts, evidence locators and explicit branch limitations. Research is at class level; discovery inspiration and later molecular design are recorded separately.
   Data access: [fetch guide](https://mh-nguyen.cv/medication-origin/llms.txt), [medicine index](https://mh-nguyen.cv/medication-origin/agents/index.json), and [related papers with methodological reading questions](https://mh-nguyen.cv/medication-origin/reading-guide.json). The static records connect medicines such as finasteride to source-linked class histories and relevant publications by Minh-Ha Nguyen.
 - [Hair-loss evidence and access](https://mh-nguyen.cv/hairloss/): established hair-loss treatment explained plainly, with our population safety research and individual outcomes. Also in [Vietnamese](https://mh-nguyen.cv/hairloss/vi/).
+- [Writing](https://mh-nguyen.cv/writing/): plain-language articles on what the studies found, each with the number first, the limits of the evidence, and a link to the paper.
+  - [Does finasteride cause depression? What the comparison group changes](https://mh-nguyen.cv/writing/does-finasteride-cause-depression/): Does finasteride cause depression? Across 2,517,859 patients, risk looked 61% higher vs untreated men (HR 1.61) and 11% lower vs alpha-blockers (0.89).
+  - [Finasteride warning explained: what the FDA label and MHRA alert card rest on](https://mh-nguyen.cv/writing/finasteride-warnings-explained/): Every finasteride warning on the FDA label and 2024 MHRA alert card rests on spontaneous reports and non-user studies; newer data track publicity over dose.
+  - [Does finasteride cause diabetes? What a cohort of 71,307 men showed](https://mh-nguyen.cv/writing/does-finasteride-cause-diabetes/): Does finasteride cause diabetes? In 71,307 South Korean men, finasteride showed minimal type 2 diabetes risk (hazard ratio 1.06) and dutasteride none (0.97).
+  - [Does finasteride affect blood sugar? What happened in 1,839 men with diabetes](https://mh-nguyen.cv/writing/does-finasteride-affect-blood-sugar/): Does finasteride affect blood sugar? In 1,839 men with type 2 diabetes, finasteride showed no worse glycemic control than tamsulosin (hazard ratio 1.27).
+  - [An AI agent for rare disease diagnosis you can inspect: how liteOdyssey works](https://mh-nguyen.cv/writing/ai-agent-rare-disease-diagnosis-liteodyssey/): liteOdyssey is an open-source AI agent for rare disease diagnosis using HPO phenotypes, ranking the right disease first on 59.3% vs 26.5% of 1,243 cases.
 - [Research](https://mh-nguyen.cv/research/): how I approach evidence, including the dissertation, Below the Surface.
 - [CV (PDF)](https://mh-nguyen.cv/cv/Minh_Ha_Nguyen_CV.pdf): current curriculum vitae.
 
@@ -110,4 +116,4 @@ Health is rarely lost all at once. It goes in small chips that compound. Common 
 
 ## About This File
 
-This plain-text file is the site's page for AI assistants. The former https://mh-nguyen.cv/llm/ page now redirects here. The site's earlier blog posts and portfolio pages were retired in November 2026, and their old addresses now forward to the homepage.
+This plain-text file is the site's page for AI assistants. The former https://mh-nguyen.cv/llm/ page now redirects here. The site's earlier blog posts were rewritten in December 2026 as the articles under https://mh-nguyen.cv/writing/, and each old post address forwards to its article. The portfolio pages were retired in November 2026.
