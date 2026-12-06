@@ -25,15 +25,15 @@ export default defineConfig({
     }
   },
   site: 'https://mh-nguyen.cv',
-  // The blog and portfolio were retired in Nov 2026; their old addresses land on the homepage.
+  // The old blog and portfolio were retired in Nov 2026. The posts returned in Dec 2026 as the
+  // articles under /writing/; each old address forwards to the article that replaced it.
   redirects: {
-    '/writing': '/',
     '/portfolio': '/',
-    '/portfolio/liteodyssey': '/',
+    '/portfolio/liteodyssey': '/writing/ai-agent-rare-disease-diagnosis-liteodyssey/',
     '/portfolio/pihf-mcp': '/',
-    '/posts/5-aris-depression-explained': '/',
-    '/posts/finasteride-depression-warning': '/',
-    '/posts/hira-diabetes-study-explained': '/',
-    '/posts/nz-glycemic-control-explained': '/',
+    '/posts/5-aris-depression-explained': '/writing/does-finasteride-cause-depression/',
+    '/posts/finasteride-depression-warning': '/writing/finasteride-warnings-explained/',
+    '/posts/hira-diabetes-study-explained': '/writing/does-finasteride-cause-diabetes/',
+    '/posts/nz-glycemic-control-explained': '/writing/does-finasteride-affect-blood-sugar/',
   },
 });

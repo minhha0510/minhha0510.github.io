@@ -1,0 +1,67 @@
+---
+import { getCollection, render } from 'astro:content';
+import PaperPage from '../../layouts/PaperPage.astro';
+
+export async function getStaticPaths() {
+  const entries = await getCollection('writing');
+  return entries.map((entry) => ({ params: { slug: entry.id }, props: { entry, entries } }));
+}
+const { entry, entries } = Astro.props;
+const { Content } = await render(entry);
+const d = entry.data;
+const path = `/writing/${entry.id}/`;
+const fmt = (x: Date) => x.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const short = (x: Date) => x.toLocaleDateString('en-GB', { month: 'short', year: 'numeric', timeZone: 'UTC' });
+const minutes = Math.max(1, Math.round((entry.body ?? '').split(/\s+/).length / 230));
+const related = d.related.map((id) => entries.find((e) => e.id === id)).filter(Boolean);
+// Search engines cut title links near 60 characters: add the site name only when it fits.
+const baseTitle = d.seoTitle ?? d.title;
+const tagTitle = baseTitle.length <= 47 ? `${baseTitle} | Minh-Ha Nguyen` : baseTitle;
+const paperUrl = d.paper?.doi ? `https://doi.org/${d.paper.doi}` : d.paper?.url;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: d.title,
+  description: d.description,
+  datePublished: d.date.toISOString().slice(0, 10),
+  dateModified: (d.updated ?? d.date).toISOString().slice(0, 10),
+  mainEntityOfPage: `https://mh-nguyen.cv${path}`,
+  inLanguage: 'en',
+  author: { '@type': 'Person', name: 'Minh-Ha Nguyen', url: 'https://mh-nguyen.cv/', jobTitle: 'Pharmacist and epidemiologist', affiliation: { '@type': 'Organization', name: 'Vanderbilt University' } },
+  publisher: { '@type': 'Person', name: 'Minh-Ha Nguyen', url: 'https://mh-nguyen.cv/' },
+  ...(paperUrl ? { citation: { '@type': 'ScholarlyArticle', name: d.paper!.citation, url: paperUrl } } : {}),
+};
+---
+<PaperPage title={tagTitle} description={d.description} path={path} label="Writing"
+  stationery={[['Topic', d.topic], ['Date', short(d.date)]]} jsonLd={jsonLd}>
+  <article class="row">
+    <div class="margin" aria-hidden="true">Notes<small>on the evidence</small></div>
+    <div class="essay-col">
+      <p class="essay-meta">{d.topic} · <time datetime={d.date.toISOString().slice(0, 10)}>{fmt(d.date)}</time> · {minutes} min read</p>
+      <h1 class="essay-title">{d.title}</h1>
+      <p class="essay-answer">{d.answer}</p>
+      <div class="essay-body"><Content /></div>
+      {d.paper && (
+        <section class="essay-box" aria-label="The paper">
+          <h2>The paper</h2>
+          <p>{d.paper.citation}</p>
+          <p class="links">
+            {d.paper.doi && <a href={`https://doi.org/${d.paper.doi}`}>doi:{d.paper.doi}</a>}
+            {d.paper.pmid && <a href={`https://pubmed.ncbi.nlm.nih.gov/${d.paper.pmid}/`}>PubMed {d.paper.pmid}</a>}
+            {!d.paper.doi && d.paper.url && <a href={d.paper.url}>{d.paper.url.replace('https://', '')}</a>}
+          </p>
+        </section>
+      )}
+      {related.length > 0 && (
+        <nav class="essay-box" aria-label="Read next">
+          <h2>Read next</h2>
+          <ul>{related.map((r) => <li><a href={`/writing/${r!.id}/`}>{r!.data.title}</a></li>)}</ul>
+        </nav>
+      )}
+      <section class="essay-box essay-byline" aria-label="About the author">
+        <h2>Written by</h2>
+        <p><a href="/">Minh-Ha Nguyen</a>, pharmacist and epidemiologist, PhD candidate in Epidemiology at Vanderbilt University. Published {fmt(d.date)}. Corrections are welcome: <a href="mailto:ha.m.nguyen@vanderbilt.edu">ha.m.nguyen@vanderbilt.edu</a>.</p>
+      </section>
+    </div>
+  </article>
+</PaperPage>

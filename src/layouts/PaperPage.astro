@@ -1,0 +1,73 @@
+---
+import writingCss from '../styles/writing.css?url';
+
+interface Props {
+  title: string;
+  description: string;
+  path: string;
+  label: string;
+  stationery: [string, string][];
+  jsonLd?: Record<string, unknown>;
+  ogType?: string;
+}
+const { title, description, path, label, stationery, jsonLd, ogType = 'article' } = Astro.props;
+const url = new URL(path, 'https://mh-nguyen.cv').href;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="author" content="Minh-Ha Nguyen" />
+    <meta name="theme-color" content="#0f1c3f" />
+    <link rel="canonical" href={url} />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={url} />
+    <meta property="og:site_name" content="Minh-Ha Nguyen" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM-friendly site information" />
+    <script is:inline>
+      (function() {
+        const theme = localStorage.getItem('theme') ||
+          (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      })();
+    </script>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/paper/paper.css" />
+    <link rel="stylesheet" href={writingCss} />
+    {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+    <script is:inline src="/paper/paper.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="paper-head">
+      <a class="paper-name" href="/"><span aria-hidden="true">←</span> Minh-Ha Nguyen</a>
+      <span class="paper-project">{label}</span>
+      <nav aria-label="Primary navigation">
+        <a href="/writing/">All articles</a>
+        <a href="/hairloss/">Hair-loss evidence</a>
+        <a href="/research/">Research</a>
+        <button class="theme-toggle" type="button" aria-label="Toggle theme">
+          <span class="moon" aria-hidden="true">☾</span>
+          <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+        </button>
+      </nav>
+    </header>
+    <main class="sheet essay" id="main-content" tabindex="-1">
+      <div class="holes" aria-hidden="true"></div>
+      <div class="mline" aria-hidden="true"><i class="ink"></i></div>
+      <i class="nib" aria-hidden="true"></i>
+      <div class="stationery" aria-hidden="true">{stationery.map(([k, v]) => <span>{k}<b>{v}</b></span>)}</div>
+      <slot />
+    </main>
+    <footer class="paper-foot">
+      <p>© {new Date().getFullYear()} Minh-Ha Nguyen</p>
+      <p><a href="/">Home</a> · <a href="/writing/">Writing</a> · <a href="/llms.txt">For AI assistants</a></p>
+    </footer>
+  </body>
+</html>

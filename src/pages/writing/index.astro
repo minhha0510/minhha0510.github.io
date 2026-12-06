@@ -1,0 +1,35 @@
+---
+import { getCollection } from 'astro:content';
+import PaperPage from '../../layouts/PaperPage.astro';
+
+const entries = (await getCollection('writing')).sort((a, b) => a.data.order - b.data.order);
+const description = 'Plain-language articles on what my studies found: finasteride and depression, finasteride and blood sugar, the regulator warnings, and AI for rare-disease diagnosis.';
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: 'Writing | Minh-Ha Nguyen',
+  url: 'https://mh-nguyen.cv/writing/',
+  description,
+  hasPart: entries.map((e) => ({ '@type': 'Article', headline: e.data.title, url: `https://mh-nguyen.cv/writing/${e.id}/` })),
+};
+---
+<PaperPage title="Writing | Minh-Ha Nguyen" description={description} path="/writing/" label="Writing"
+  stationery={[['Articles', String(entries.length)], ['Date', 'Dec 2026']]} jsonLd={jsonLd} ogType="website">
+  <section class="row">
+    <div class="margin" aria-hidden="true">Notes<small>on the evidence</small></div>
+    <div class="essay-col">
+      <p class="essay-meta">Writing</p>
+      <h1 class="essay-title">What the studies found, in plain words.</h1>
+      <p class="essay-answer">Each article answers one question people ask, gives the number first, and says what the evidence cannot tell you. Every one links to the paper behind it.</p>
+      <ul class="essay-list">
+        {entries.map((e) => (
+          <li>
+            <span class="essay-meta">{e.data.topic}</span>
+            <a class="t" href={`/writing/${e.id}/`}>{e.data.title}</a>
+            <p>{e.data.description}</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+</PaperPage>
