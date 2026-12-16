@@ -14,6 +14,7 @@ export default defineConfig({
         'https://mh-nguyen.cv/hairloss/',
         'https://mh-nguyen.cv/hairloss/vi/',
         'https://mh-nguyen.cv/medication-origin/',
+        'https://mh-nguyen.cv/radiation/',
       ],
       // /about/ is a noindex redirect to the homepage.
       filter: (page) => page !== 'https://mh-nguyen.cv/about/',

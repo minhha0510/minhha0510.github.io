@@ -1,0 +1,46 @@
+# Invisible Rays, Measured Lives: Radiation Physics, Historical Dosimetry, and Parkinson's Disease
+
+> Public interactive web book at https://mh-nguyen.cv/radiation/: companion to Minh-Ha Nguyen's Vanderbilt University PhD dissertation, "Below the Surface: Modeling Hidden Bias for Causal Inference in Large-Scale Health Data."
+
+## Authors and Attribution
+
+- **Minh-Ha Nguyen** (Vanderbilt University): Direction, epidemiologic design, dissertation methodology, and two-stage storytelling pipeline.
+- **Gemini (Antigravity)**: Content writing and source-grounded evidence synthesis.
+- **Claude (Opus)**: Interactive two-job scientific visualizations (modeled on Colloquium visual clarity principles).
+
+## What This Web Book Covers
+
+Six chapters, 62 queryable source-verified facts, 18 primary literature and standard anchors, and 8 interactive figures tracing ionizing radiation from the unstable nucleus to the 10 mGy Parkinson's disease problem:
+
+- **Chapter 01: Same Word, Different Worlds: Why Alpha, Beta, and Gamma Split Human Cohorts** (14 min read) - Sets the human scene at Rocky Flats and Los Alamos, anchors milligray and millisievert against everyday U.S. natural background (NCRP 160), quantifies how 1 mGy of inhaled plutonium compounds ~5.6x over 50 years, unpacks thoracic lymph-node buildup and 75-year Los Alamos mortality outcomes, and then works backward through tissue stopping power and the unstable nucleus to explain why sealed submarine reactors isolate the brain question.
+- **Chapter 02: The Salt Mine and the Whisper: Historical Dosimetry and Brain-Dose Error** (16 min read) - Opens in a Kansas salt mine with 27 re-read Gardray film badges, contrasts that validation with the 1% to 2% Parkinson's whisper at 10 mGy and the choice of mGy over mSv, traces the 1944 Chicago and Los Alamos film-badge revolution and film-to-TLD-to-OSL eras, uncovers the hidden arithmetic of left-censored zeros and uncleaned DOE archives, follows internal plutonium detective work at LANL and Rocky Flats, and closes on sternum-to-skull geometry and NCRP Commentary No. 34 error structure leading into Aim 1b.
+- **Chapter 03: Ash on the Pasture: Trinity Fallout and the Million Person Study** (16 min read) - Opens in the dawn fallout downwind of Trinity, traces the NCI 721-precinct reconstruction showing why pasture-cow-milk I-131 made thyroid doses tower over bone marrow, follows the wartime uranium fuel chain back to Mallinckrodt (St. Louis) and Oak Ridge's Y-12 'Girls of Atomic City' (TEC), and explains why the one-million-person MPS was built to replace single-flash 1945 extrapolations.
+- **Chapter 04: Watch Beside a Sealed Sun: Inside the Nuclear Navy and the 10 mGy World** (15 min read) - Steps inside a pressurized-water nuclear submarine to contrast its clean external-gamma field against messy weapons-plant cohorts, walks through the deduplication of 165,906 NARER records into 126,400 medically screened men (5-registry dosimetry, 99.5% follow-up, 81.9% of 50,205 Medicare survivors at <=10 mGy), unpacks the healthy-soldier paradox vs. threefold shipyard mesothelioma, and explains why NASA co-funds submariners as its Mars analogue.
+- **Chapter 05: What Radiation Does to a Thinking Brain: From Biophysics to Parkinson's** (16 min read) - Contrasts the global PD rise and death-certificate blind spot (11%-23% capture) against the full epidemiologic landscape (Mayak clinical incidence, MPS 6- and 7-cohort mortality, null A-bomb survivors, INWORKS, and Ontario vs. Canadian dementia), then unpacks verified neurobiology from the RRS CNS symposium (male-specific mouse 10 Gy microglial C1q/C3/CR3 synaptic pruning and rat 100 mGy 6-ion GCRSim 700 ms executive switch costs) while keeping the low-dose causal ceiling honest.
+- **Chapter 06: Measuring a Whisper: The 10 mGy Bridge to the Dissertation** (16 min read) - Unifies the handbook directly onto Ha's three-Aim validity spine: anchors the March 2026 provisional submariner estimate (HR 1.069/100 mGy; 10 mGy CI 0.98 to 1.03), shows how a 0.9 pp specificity shift creates a false RR of 1.99 (Aim 1a) and how 35.8% zero-dose bounds meet NCRP 34 error models (Aim 1b), explains delayed-entry IPSW and two-part GPS across the 126,400-man source roster (Aim 2), demonstrates bidirectional smoking tipping points (Aim 3), and closes on where future validation dollars buy the most statistical truth.
+
+## Primary Sources Cited
+
+- Boice et al. (2022) LANL (2022): Mortality among workers at the Los Alamos National Laboratory, 1943-2017. International Journal of Radiation Biology, 98(4):722-749. DOI: https://doi.org/10.1080/09553002.2021.1917784
+- Samuels & Leggett (2023) (2023): Dose reconstruction for plutonium-239 intakes at the Rocky Flats Plant. International Journal of Radiation Biology, 99(12):1841-1852. DOI: https://doi.org/10.1080/09553002.2023.2241896
+- Ellis et al. (2022) (2022): Historical perspective on the department of energy mortality studies: focus on the collection and storage of individual worker data. International Journal of Radiation Biology, 98(4):560-567. DOI: https://doi.org/10.1080/09553002.2018.1547851
+- Yoder et al. (2022) (2022): Dosimetry for the study of medical radiation workers with a focus on the mean absorbed dose to the lung, brain and other organs. International Journal of Radiation Biology, 98(4):619-630. DOI: https://doi.org/10.1080/09553002.2018.1549756
+- Boice et al. (2022) MPS (2022): The Million Person Study, whence it came and why. International Journal of Radiation Biology, 98(4):537-550. DOI: https://doi.org/10.1080/09553002.2019.1589015
+- Bellamy et al. (2024) / NCRP 34 (2024): Dosimetric uncertainty structures, NCRP Commentary No. 34, and NCRP Report 178 brain-dose reconstruction. International Journal of Radiation Biology, 100(10):1393-1404 and Radiation Research, 202(6). DOI: https://doi.org/10.1080/09553002.2024.2381482
+- AME2020 / NNDC NuDat (2021): The AME 2020 Atomic Mass Evaluation and NNDC NuDat Evaluated Nuclear Decay Data. Chinese Physics C, 45(3):030002-030003 and NNDC NuDat.
+- NIST ASTAR / ESTAR / XCOM (2017): Stopping-Power and Range Tables (ASTAR/ESTAR) and Photon Cross Sections Database (XCOM) in Liquid Water. National Institute of Standards and Technology (NIST Standard Reference Databases).
+- ICRP 103 (2007) & ICRU (2007): The 2007 Recommendations of the International Commission on Radiological Protection (ICRP Publication 103) and ICRU Unit History. Annals of the ICRP, 37(2-4):1-332.
+- Pardue, Goldstein & Wollan (1944) (1944): Photographic Film as a Pocket Dosimeter (Chicago Met Lab) and Los Alamos Site Y Wartime Personnel Monitoring (1944-1946). Manhattan Project Metallurgical Laboratory and Los Alamos Site Y Historical Reports.
+- NCRP Report No. 160 (2009) (2009): Ionizing Radiation Exposure of the Population of the United States (NCRP Report No. 160). NCRP Report No. 160, Bethesda, MD.
+- Nguyen Dissertation Aims (2026) (2026): Specific Aims: Low-Dose Ionizing Radiation and Incident Parkinson's Disease in U.S. Navy Nuclear Submariners. Vanderbilt University PhD Dissertation Proposal (Canonical Specific Aims).
+- Simon, Bouville & Cahoon (2020) NCI Trinity (2020): Dose Reconstruction and Projected Cancer Risks for New Mexico Residents from the 1945 Trinity Nuclear Test. Health Physics, 119(4) Special Issue (October 2020).
+- Boice et al. (2023) TEC Y-12 (2023): Mortality among Tennessee Eastman Corporation (TEC) uranium processing workers, 1943-2019. International Journal of Radiation Biology, 99(2):208-228. DOI: https://doi.org/10.1080/09553002.2022.2078003
+- Milder et al. (2024) Mallinckrodt (2024): Third mortality follow-up of the Mallinckrodt uranium processing workers, 1942-2019. International Journal of Radiation Biology, 100(2):161-175. DOI: https://doi.org/10.1080/09553002.2023.2267640
+- MPS Submariner SMR Registry (2026) (2026): Canonical Standardized Mortality Ratio Registry for the MPS U.S. Navy Nuclear Submariner Cohort. Project Canonical Numerical Registry (OEM Submission Verification).
+- Zablotska et al. (2023) RRS CNS (2023): Radiation and CNS effects: summary of evidence from a recent symposium of the Radiation Research Society. International Journal of Radiation Biology, 99(9):1332-1342. DOI: https://doi.org/10.1080/09553002.2023.2142984
+- Nguyen Dissertation Strategy (2026) (2026): Research Strategy and Statistical Approach: Low-Dose Ionizing Radiation and Incident Parkinson's Disease in U.S. Navy Nuclear Submariners. Vanderbilt University PhD Dissertation Proposal (Canonical Approach).
+
+## Related Pages
+
+- Author homepage: https://mh-nguyen.cv/
+- Site-wide AI guide: https://mh-nguyen.cv/llms.txt
